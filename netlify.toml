@@ -5,6 +5,10 @@
   JEKYLL_ENV = "production"
   # Node.js only builds the Netlify Functions (newsletter, monthly rebuild).
   NODE_VERSION = "22"
+  # Ruby for Jekyll. Pinned since Netlify's default moved to Ruby 3.4, where
+  # Jekyll's template engine (liquid 4.0.4) no longer finds "bigdecimal" and
+  # the build fails (15 Dec 2026).
+  RUBY_VERSION = "3.3.6"
 
 # Deploy Previews also build documents dated in the future, so puzzles written
 # ahead for coming months can be checked before they go live. The published
