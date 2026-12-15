@@ -7,3 +7,6 @@ Gemfile.lock
 images/Thumbs.db
 images/Thumbs.db
 images/Thumbs.db
+
+# Private notes (admin commands, settings); never in Git
+_private/

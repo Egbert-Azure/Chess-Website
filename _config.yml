@@ -50,6 +50,7 @@ exclude:
   - package.json
   - package-lock.json
   - README.md
+  - _private
   - .github
   - node_modules
   - vendor/bundle/
