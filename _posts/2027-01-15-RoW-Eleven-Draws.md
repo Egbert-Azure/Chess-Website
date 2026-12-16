@@ -13,8 +13,9 @@ featured: false
 
 A little entertainment before the chess. On 10 November 2026, ChessBase finally came to the Mac. Good news, you'd think. The catch: you don't buy it, you rent it. Oh, here we are again SaaS - another subscription to squeeze out some money: €9.95 a month, or €99.95 a year.
 
-Then I read the feature list. "Stockfish from the cloud, without taxing your Mac." "Analyse with up to 128 cores on a remote machine." Now where have I heard that before? Right here. Stockfish on a laptop drains the battery, so I built a [remote Stockfish cluster](https://github.com/Egbert-Azure/stockfish-cluster) and sent the concept and a draft architecture to Matthias Wüllenweber himself after extensive discussions with his customer support and developer team.
-I shared the architecture, the code and concept, the why and the how.
+Then I read the feature list. "Stockfish from the cloud, without taxing your Mac." "Analyse with up to 128 cores on a remote machine." 
+Now where have I heard that before? Right here. Stockfish on a laptop drains the battery, so I built a [remote Stockfish cluster](https://github.com/Egbert-Azure/stockfish-cluster) and sent the concept and a draft architecture to Matthias Wüllenweber himself — after hitting a brick wall with his support and developer teams, who neither understood the concept nor bothered to listen.
+I shared the architecture, the code and concept, the why and the how, everything - and published on GitHub including extensive test scenarios and performance checks.
 
 What came back was
 > [!NOTE]
