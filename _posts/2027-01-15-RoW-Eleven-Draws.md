@@ -11,20 +11,34 @@ featured: false
 
 ---
 
-A little entertainment before the chess. On 10 November 2026, ChessBase finally came to the Mac. Good news, you'd think. The catch: you don't buy it, you rent it. Oh, here we are again SaaS - another subscription to squeeze out some money: €9.95 a month, or €99.95 a year.
+A little entertainment before the chess. On 10 November 2026, ChessBase finally came to the Mac. Good news, you'd think. The catch: you don't buy it, you rent it. Oh, here we are again, SaaS — another subscription to squeeze out some money: €9.95 a month, or €99.95 a year.
 
-Then I read the feature list. "Stockfish from the cloud, without taxing your Mac." "Analyse with up to 128 cores on a remote machine." 
+Then I read the feature list. "Stockfish from the cloud, without taxing your Mac." "Analyse with up to 128 cores on a remote machine."
+
 Now where have I heard that before? Right here. Stockfish on a laptop drains the battery, so I built a [remote Stockfish cluster](https://github.com/Egbert-Azure/stockfish-cluster) and sent the concept and a draft architecture to Matthias Wüllenweber himself — after hitting a brick wall with his support and developer teams, who neither understood the concept nor bothered to listen.
-I shared the architecture, the code and concept, the why and the how, everything - and published on GitHub including extensive test scenarios and performance checks.
 
-What came back was
+I shared the architecture, the code, the concept, the why and the how — everything. I published it on GitHub under GPL-3.0, including extensive test scenarios and performance checks.
+
+What came back was:
+
 > [!NOTE]
 > Thanks for this detailed material! I find it fascinating, and it will certainly help us as we try things out. We are absolutely swamped until the release of CB17 in mid-November, but we’ll take a look after that. This would also make for an interesting topic for the website. Thanks and best regards, Matthias
 
-
 I never heard back ([What's next?](https://chess.myvortexcloud.com/whats-next), March 2024). In November 2024, ChessBase 18 offered a remote engine with two cores, and more power for rent in Ducats ([Tools and Weapons](https://chess.myvortexcloud.com/tools-and-weapons)). Now it's up to 128 cores, and they didn't even dress it up: their own Mac page describes my idea in nearly my words.
 
-I’ll take it as a compliment—a late one. They took an open-source concept and architecture and turned it into a recurring revenue stream. Does it hurt? Maybe the community—and my ego (which doesn't matter at all, because... there is no ego). 
+There is, however, a more serious point here. I published the project under GPL-3.0, deliberately choosing a licence that protects the openness of derivative works. Commercial use is permitted; that's part of open source. I wasn't looking for royalties, nor do I claim ownership of the underlying idea.
+
+But there is a difference between contributing work to an open-source community and seeing a commercial vendor turn the same concept into a subscription product after having received the architecture, implementation and technical documentation directly from you. No acknowledgement, no follow-up, not even a mention of where the idea originated.
+
+Perhaps that's entirely legitimate. The GPL certainly allows commercial use within its terms. But legal permission and community spirit are two different things.
+
+I no longer maintain the project proactivly, and I have no intention of turning this into a dispute. The code remains available, the licence remains GPL-3.0, and the contribution is there for anyone to examine.
+And this isn't the first time ChessBase has run into trouble with open-source licensing. In November 2022, ChessBase settled a dispute with the Stockfish developers after admitting that it had used Stockfish in violation of its licence in Fat Fritz 2 and Houdini 6. The settlement required corrections, restrictions on distribution and the appointment of a Free Software Compliance Officer. The Stockfish developers received no financial compensation, not even their legal fees ([Settlement Reached in Stockfish v ChessBase](https://lichess.org/@/lichess/blog/settlement-reached-in-stockfish-v-chessbase/Y3u1mRAA)).
+
+Different circumstances, certainly, but it does put my own experience into a somewhat broader context. Open source is built on trust and respect for the work of others. A licence establishes the legal conditions; it cannot enforce the spirit of the community.
+
+I'll take it as a compliment — a late one. Does it hurt? Maybe the community — and my ego (which doesn't matter at all, because... there is no ego).
+
 Either way, I left ChessBase for HIARCS in April 2026 ([Back on the Board](https://chess.myvortexcloud.com/Back-on-the-Board)), and the Mac version won't bring me back. Now, to the chess.
 
 ## The tournament
